@@ -1,0 +1,7 @@
+ 1 64 64 1 0 0                                NLAY,NROW,NCOL,STRESS PERIOD
+ 0
+CONSTANT    5.
+CONSTANT    5.
+CONSTANT    1.00000
+CONSTANT   0.00000
+1    5    1.   tr
